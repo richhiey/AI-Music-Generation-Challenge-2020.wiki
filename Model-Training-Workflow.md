@@ -1,1 +1,1 @@
-file:///home/richhiey/Downloads/Untitled%20Diagram.png
+![](file:///home/richhiey/Downloads/Untitled%20Diagram.png)
