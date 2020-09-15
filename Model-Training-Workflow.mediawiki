@@ -1,1 +1,1 @@
-[[https://github.com/richhiey1996/AI-Music-Generation-Challenge-2020/tree/master/images|alt=model_training_workflow]]
+[[https://github.com/richhiey1996/AI-Music-Generation-Challenge-2020/tree/master/images]]
