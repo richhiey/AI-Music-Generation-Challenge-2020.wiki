@@ -1,1 +1,1 @@
-![](https://github.com/richhiey1996/AI-Music-Generation-Challenge-2020/blob/master/images/model_training.png)
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
