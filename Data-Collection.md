@@ -7,8 +7,8 @@ From these resources, I was able to obtain a decent number of tunes. However, AB
 
 I create different CSV files to contain different sub-collections of tunes. The sub-collections of tunes that I use are provided below.
 
-- [365 Double Jigs - ONeil's Dance Music of Ireland]()
-- [All tunes in 6/8 Meter from TheSession Data Dump]()
-- [All tunes from TheSession Data Dump]()
+- [365 Double Jigs - ONeil's Dance Music of Ireland](https://drive.google.com/file/d/1dHmJBkEq7pLqXl_VvJaRXCfDEJOSGS02/view?usp=sharing)
+- [All tunes in 6/8 Meter from TheSession Data Dump](https://drive.google.com/file/d/1h_YHNiVjtLsVKdbQZFlOiq0P878Iylj4/view?usp=sharing)
+- [All tunes from TheSession Data Dump](https://drive.google.com/file/d/1wr4fkWStMjCt4fcbGZOACaQqAR0XoNLd/view?usp=sharing)
 
 These CSV files are further used for creation of datasets by feeding them into the preprocessing pipeline. You can read more about the next steps [here](https://github.com/richhiey1996/AI-Music-Generation-Challenge-2020/wiki/Preprocessing).
